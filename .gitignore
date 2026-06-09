@@ -1,0 +1,27 @@
+# Python
+Client/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js
+my-mcp-server/node_modules/
+node_modules/
+
+# TypeScript build output
+my-mcp-server/build/
+
+# SQLite database (auto-generated on first run)
+crm.db
+
+# Claude Code
+.claude/
+**/.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env
