@@ -56,7 +56,7 @@ Ollama → 整理成自然語言回覆使用者
 
 ```bash
 git clone <your-repo-url>
-cd MCPTest
+cd MCP_S1
 ```
 
 ---
